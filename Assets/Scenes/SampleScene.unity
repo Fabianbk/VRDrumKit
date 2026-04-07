@@ -926,14 +926,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 79314874}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3aaaddf7ac151ef4d9b7d0fdb98f5c6a, type: 3}
+  m_Script: {fileID: 11500000, guid: cde70cfa39020b449a52a7168b9005e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   drumKey: 102
   minimumVelocity: 0.5
   cooldownTime: 0.05
+  enableHaptics: 1
+  hapticIntensity: 0.7
+  hapticDuration: 0.1
   hitColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   flashDuration: 0.1
+  hitParticles: {fileID: 0}
   hitSound: {fileID: 0}
 --- !u!1 &410087039
 GameObject:
@@ -2309,14 +2313,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 1792760232}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3aaaddf7ac151ef4d9b7d0fdb98f5c6a, type: 3}
+  m_Script: {fileID: 11500000, guid: cde70cfa39020b449a52a7168b9005e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  drumKey: 103
+  drumKey: 102
   minimumVelocity: 0.5
   cooldownTime: 0.05
+  enableHaptics: 1
+  hapticIntensity: 0.7
+  hapticDuration: 0.1
   hitColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   flashDuration: 0.1
+  hitParticles: {fileID: 0}
   hitSound: {fileID: 0}
 --- !u!1 &1821657387
 GameObject:
@@ -2598,14 +2606,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 1961692522}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3aaaddf7ac151ef4d9b7d0fdb98f5c6a, type: 3}
+  m_Script: {fileID: 11500000, guid: cde70cfa39020b449a52a7168b9005e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  drumKey: 100
+  drumKey: 102
   minimumVelocity: 0.5
   cooldownTime: 0.05
+  enableHaptics: 1
+  hapticIntensity: 0.7
+  hapticDuration: 0.1
   hitColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   flashDuration: 0.1
+  hitParticles: {fileID: 0}
   hitSound: {fileID: 0}
 --- !u!1 &2063679689
 GameObject:
@@ -2652,12 +2664,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 2063679689}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6917e60b4aa8de14aad5492c8af42183, type: 3}
+  m_Script: {fileID: 11500000, guid: f72e4346d9e052b49b530f8d3d1da133, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   controllerNode: 5
   velocityMultiplier: 1.5
   maxVelocity: 5
+  stickTrail: {fileID: 0}
   currentVelocity: {x: 0, y: 0, z: 0}
   currentSpeed: 0
 --- !u!136 &2063679692
@@ -2805,12 +2818,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 2087774328}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6917e60b4aa8de14aad5492c8af42183, type: 3}
+  m_Script: {fileID: 11500000, guid: f72e4346d9e052b49b530f8d3d1da133, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   controllerNode: 4
   velocityMultiplier: 1.5
   maxVelocity: 5
+  stickTrail: {fileID: 0}
   currentVelocity: {x: 0, y: 0, z: 0}
   currentSpeed: 0
 --- !u!136 &2087774331
