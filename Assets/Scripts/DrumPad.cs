@@ -173,6 +173,7 @@ public class DrumPad : MonoBehaviour
             case KeyCode.J: return 0x4A;
             case KeyCode.K: return 0x4B;
             case KeyCode.L: return 0x4C;
+            case KeyCode.S: return 0x53;
             
             // Common keys
             case KeyCode.Space: return 0x20;
